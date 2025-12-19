@@ -602,7 +602,7 @@ export default {
       if (!file || !file.raw) return;
 
       // 文件上传前的验证
-      const isLt10M = file.size / 1024 / 1024 < 10;
+      const isLt10M = file.size / 1024 / 1024 < 100;
       if (!isLt10M) {
         this.$message.error('文件大小不能超过10MB!');
         return;
@@ -617,7 +617,7 @@ export default {
     },
     beforeUpload: function (file) {
       // 文件上传前的验证
-      const isLt10M = file.size / 1024 / 1024 < 10;
+      const isLt10M = file.size / 1024 / 1024 < 100;
       if (!isLt10M) {
         this.$message.error('文件大小不能超过10MB!');
         return false;
